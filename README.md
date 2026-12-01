@@ -16,7 +16,7 @@ with a template-correlation baseline on MIT-BIH, using NSTDB `em` noise.
 - 指標：AUROC，3 個隨機種子
 
 ## 結果 Result
-![AUROC](fig_ecg2.png)
+![AUROC](2.png)
 
 乾淨及 12 dB 以上，自編碼器略優於基準線；6 dB 以下兩者皆趨近隨機，
 加雜訊訓練未能超越簡單基準線。
